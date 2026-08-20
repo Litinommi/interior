@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#29241f" />
+  <rect x="0" y="0" width="1200" height="630" fill="url(#grad)" opacity="0.6" />
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5b4530" />
+      <stop offset="1" stop-color="#1a1714" />
+    </linearGradient>
+  </defs>
+  <text x="90" y="300" font-family="Georgia, serif" font-size="64" fill="#faf8f5">[Studio Name]</text>
+  <text x="90" y="360" font-family="Arial, sans-serif" font-size="28" fill="#c98a5e" letter-spacing="2">
+    RESIDENTIAL INTERIOR DESIGN &amp; CRAFTSMANSHIP
+  </text>
+  <text x="90" y="420" font-family="Georgia, serif" font-size="32" fill="#e9ddc9">From Concept to Completion.</text>
+</svg>
